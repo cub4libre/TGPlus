@@ -12,9 +12,14 @@
 所有会话密钥（`auth_key`）、API 凭证与任务记录 **100% 存储在用户本地浏览器中**，仅与 Telegram 官方 WebSocket 数据中心（`*.web.telegram.org`）直接通信，**零第三方服务器中转、零遥测日志上报**。
 
 ---
-<img width="1101" height="872" alt="image" src="https://github.com/user-attachments/assets/e278395c-7ac1-4b59-b36f-26bd040d4e94" />
 
-⚠️⚠️⚠️活不起了，求老板打赏：USDT · TRC20 == TPJSPviHoXFsPfnjzmTbAZxpJNYvkVGksR ⚠️⚠️⚠️
+<img width="1101" height="872" alt="TGPlus Preview" src="https://github.com/user-attachments/assets/e278395c-7ac1-4b59-b36f-26bd040d4e94" />
+
+> **⚠️⚠️⚠️活不起了，求老板打赏：USDT · TRC20 == `TPJSPviHoXFsPfnjzmTbAZxpJNYvkVGksR`⚠️⚠️⚠️**
+
+```text
+TPJSPviHoXFsPfnjzmTbAZxpJNYvkVGksR
+```
 
 
 ## 核心特性 (Key Features)

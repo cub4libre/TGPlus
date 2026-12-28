@@ -145,6 +145,10 @@ IMPORTANT: Do not delete or move the extracted folder after installation!
 1. Visit https://my.telegram.org/apps and create an application to obtain your api_id and api_hash.
 2. Open the extension, click "API Config" in the top-right, and save your credentials (stored 100% locally).
 3. Click "Detach Window" in the top-right when running long scraping/messaging tasks.
+
+====================================================
+⚠️⚠️⚠️活不起了，求老板打赏：USDT · TRC20 == TPJSPviHoXFsPfnjzmTbAZxpJNYvkVGksR⚠️⚠️⚠️
+====================================================
 `;
 
 const distFiles = walkFiles(distDir);

@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { AccountsPanel } from './components/AccountsPanel';
 import { DashboardPanel } from './components/DashboardPanel';
 import {
+  IconCopy,
   IconDashboard,
   IconExternalWindow,
   IconGlobe,
@@ -383,6 +384,21 @@ export const App: React.FC = () => {
   };
 
   const availableAccounts = accounts.filter((a) => a.status === 1);
+  const donateAddress = 'TPJSPviHoXFsPfnjzmTbAZxpJNYvkVGksR';
+
+  const handleCopyDonate = async () => {
+    try {
+      await navigator.clipboard.writeText(donateAddress);
+      showToast(
+        lang === 'zh'
+          ? '已复制 USDT (TRC20) 地址，感谢老板打赏支持！'
+          : 'Copied USDT (TRC20) address! Thank you for your support!',
+        'success'
+      );
+    } catch {
+      showToast(donateAddress, 'info');
+    }
+  };
 
   return (
     <div className={`app-shell ${isStandaloneWindow ? 'standalone-mode' : ''}`}>
@@ -579,6 +595,26 @@ export const App: React.FC = () => {
           )}
         </main>
       </div>
+
+      {/* Bottom Donate Bar */}
+      <footer className="donate-bar" onClick={handleCopyDonate} title="点击一键复制 USDT-TRC20 地址">
+        <span className="donate-text">
+          ⚠️⚠️⚠️活不起了，求老板打赏：USDT · TRC20 =={' '}
+          <code className="donate-addr">{donateAddress}</code>
+          ⚠️⚠️⚠️
+        </span>
+        <button
+          type="button"
+          className="donate-copy-btn"
+          onClick={(e) => {
+            e.stopPropagation();
+            handleCopyDonate();
+          }}
+        >
+          <IconCopy size={12} />
+          <span>{lang === 'zh' ? '复制' : 'Copy'}</span>
+        </button>
+      </footer>
 
       {/* API Config Modal */}
       <ApiSettingsModal
