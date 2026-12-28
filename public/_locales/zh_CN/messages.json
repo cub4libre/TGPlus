@@ -1,0 +1,8 @@
+{
+  "ext_name": {
+    "message": "TGPlus 本地版 - Telegram 多账号群发器与采集器"
+  },
+  "ext_desc": {
+    "message": "纯本地无上报的 Telegram 多账号管理、协议号(.session)本地导入、群成员/隐藏发言成员采集、多账号轮询群发与批量拉人插件"
+  }
+}

@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build & Packaged Releases
+dist/
+release/
+*.crx
+*.zip
+
+# Private Signing Keys (NEVER commit!)
+*.pem
+scripts/.crx-key.pem
+
+# Environment & Editor
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log

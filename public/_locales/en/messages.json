@@ -1,0 +1,8 @@
+{
+  "ext_name": {
+    "message": "TGPlus Local - Telegram Multi-Account Scraper & Sender"
+  },
+  "ext_desc": {
+    "message": "100% local Telegram multi-account manager, local .session importer, group/hidden member scraper, bulk sender & inviter"
+  }
+}

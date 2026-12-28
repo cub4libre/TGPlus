@@ -1,0 +1,48 @@
+{
+  "name": "tgplus-local",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://github.com/cub4libre/TGPlus",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cub4libre/TGPlus.git"
+  },
+  "description": "100% local, privacy-first Telegram Multi-Account Manager, Group Member Scraper, Bulk Sender & Inviter Chrome Extension (Manifest V3 + GramJS)",
+  "keywords": [
+    "telegram",
+    "chrome-extension",
+    "manifest-v3",
+    "mtproto",
+    "gramjs",
+    "telethon-session",
+    "react",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=20.18.0"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "tsc --noEmit && vite build",
+    "pack": "npm run build && node scripts/pack.mjs",
+    "test": "node --experimental-strip-types tests/sqliteSession.test.ts"
+  },
+  "dependencies": {
+    "buffer": "^6.0.3",
+    "process": "^0.11.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "telegram": "^2.26.22"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11",
+    "vite-plugin-node-polyfills": "^0.22.0"
+  }
+}

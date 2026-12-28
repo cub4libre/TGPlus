@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "default_locale": "zh_CN",
+  "name": "__MSG_ext_name__",
+  "short_name": "TGPlus Local",
+  "description": "__MSG_ext_desc__",
+  "version": "1.0.0",
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TGPlus - Telegram 多账号采集与群发",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://*.web.telegram.org/*",
+    "https://www.googleapis.com/*"
+  ]
+}
